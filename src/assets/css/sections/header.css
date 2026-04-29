@@ -1,0 +1,71 @@
+.header {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-part {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-form {
+  display: flex;
+  align-items: center;
+  background: var(--black);
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 8px;
+  width: 400px;
+}
+
+.nav-input {
+  background: var(--black);
+  width: 100%;
+  color: var(--white);
+}
+
+.nav-btn {
+  background: var(--black);
+  color: var(--white);
+  size: 240px;
+}
+
+.nav-part:last-child {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 48px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+.logo-title {
+  color: var(--white);
+  font-size: 15px;
+  line-height: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.nav-link:hover {
+  color: var(--purple);
+}

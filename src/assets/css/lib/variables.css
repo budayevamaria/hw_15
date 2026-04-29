@@ -1,0 +1,14 @@
+:root {
+  --border: #c1c1c1;
+  --black: #141414;
+  --purple: #b295bf;
+  --gray: #a8a8a8;
+  --white: #ffffff;
+}
+
+.light {
+  --black: #ffffff;
+  --border: #141414;
+  --white: #141414;
+  --gray: #828282;
+}

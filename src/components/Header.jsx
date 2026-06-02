@@ -43,7 +43,7 @@ export default function Header() {
             <GoSearch size={20} />
           </button>
           <button className="nav-btn" onClick={toggleTheme}>
-            {isLight ? <LuSun /> : <LuMoon />}
+            {isLight ? <LuMoon /> : <LuSun />}
           </button>
         </div>
         <div className="nav-part">

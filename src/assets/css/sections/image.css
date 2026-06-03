@@ -42,3 +42,58 @@
   font-size: 18px;
   line-height: 32px;
 }
+
+.todaysimage-item {
+  margin: 10px 0 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.todaysimage-img {
+  width: 40%;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+}
+
+.todaysimage-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.todaysimage-title {
+  color: var(--white);
+  font-size: 20px;
+}
+
+.todaysimage-date {
+  color: var(--white);
+  opacity: 0.8;
+}
+
+.todaysimage-explanation {
+  color: var(--gray);
+  font-size: 20px;
+  /* line-height: 32px; */
+  margin-top: 20px;
+  text-align: center;
+  color: var(--white);
+  opacity: 0.8;
+  /* font-size: 20px; */
+  line-height: 28px;
+  font-weight: 400;
+  padding: 15px 0;
+}
+
+.apod-title {
+  margin-top: 60px;
+  text-align: center;
+  color: var(--white);
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+}

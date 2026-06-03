@@ -37,11 +37,12 @@ export default function Header() {
                 value={searchInput}
                 onChange={e => setSearchInput(e.target.value)}
               />
+              <button type="submit" className="nav-btn">
+                <GoSearch />
+              </button>
             </form>
           }
-          <button className="nav-btn">
-            <GoSearch size={20} />
-          </button>
+
           <button className="nav-btn" onClick={toggleTheme}>
             {isLight ? <LuMoon /> : <LuSun />}
           </button>

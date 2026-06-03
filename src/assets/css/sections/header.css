@@ -37,6 +37,7 @@
   background: var(--black);
   color: var(--white);
   size: 240px;
+  margin-left: 10px;
 }
 
 .nav-part:last-child {
